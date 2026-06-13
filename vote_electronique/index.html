@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Vote Électronique - Élection du Délégué</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1>🗳️ Élection du Délégué de Promotion</h1>
+            <p>Votez pour votre candidat préféré</p>
+        </header>
+
+
+        <section class="candidates-section">
+            <h2>📋 Candidats</h2>
+            <div id="candidates-container" class="candidates-grid">
+              
+                <div class="loading">Chargement des candidats...</div>
+            </div>
+        </section>
+
+
+        <section class="vote-section">
+            <h2>✍️ Formulaire de Vote</h2>
+            <div class="vote-card">
+                <form id="vote-form">
+                    <div class="form-group">
+                        <label for="id_etudiant">Identifiant Étudiant :</label>
+                        <input type="text" id="id_etudiant" name="id_etudiant" placeholder="Ex: ETU2025001" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="candidat-select">Choisir un candidat :</label>
+                        <select id="candidat-select" required>
+                            <option value="">-- Sélectionnez un candidat --</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-vote">✅ Voter</button>
+                </form>
+                <div id="message" class="message"></div>
+            </div>
+        </section>
+
+
+        <section class="results-section">
+            <h2>📊 Résultats du Scrutin</h2>
+            <div id="results-container">
+                <div class="loading">Chargement des résultats...</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
